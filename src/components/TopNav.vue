@@ -2,7 +2,7 @@
   <nav>
     <div class="logo">
       <a href="/">
-        <img src="/algonquin-pet-store.png" alt="Algonquin Pet Store Logo">
+        <span class="brand">Best Buy Demo Store, Admin</span>
       </a>
       Admin Portal
     </div>
@@ -52,6 +52,12 @@ nav {
   right: 0;
   font-size: 1.5rem;
   font-weight: bold;
+}
+
+.brand {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #fff;
 }
 
 nav img {
