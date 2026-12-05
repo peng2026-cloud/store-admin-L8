@@ -2,9 +2,9 @@
   <nav>
     <div class="logo">
       <a href="/">
-        <span class="brand">Best Buy Demo Store, Admin</span>
+        <span class="brand">Best Buy Demo Store</span>
       </a>
-      Admin Portal
+      <span class="portal">Admin Portal</span>
     </div>
     <ul class="nav-links" :class="{ 'nav-links--open': isNavOpen }">
       <li><router-link to="/orders" @click="closeNav">Orders</router-link></li>
@@ -40,7 +40,7 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #333;
+  background-color: #0a2c6b;
   color: #fff;
   padding-top: 0.5rem;
   padding-left: 1rem;
@@ -52,6 +52,11 @@ nav {
   right: 0;
   font-size: 1.5rem;
   font-weight: bold;
+}
+
+.portal {
+  margin-left: 0.75rem;
+  font-weight: normal;
 }
 
 .brand {
@@ -123,7 +128,7 @@ nav img {
     top: 100%;
     left: 0;
     right: 0;
-    background-color: #333;
+    background-color: #0a2c6b;
     padding: 1rem;
   }
 
